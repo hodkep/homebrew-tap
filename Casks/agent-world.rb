@@ -1,9 +1,9 @@
 cask "agent-world" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.17.0"
-  sha256 arm:   "348bd69d6ad7ca138f9225b70e70aacba49491b5ced92449e212326ce4bf45e8",
-         intel: "a6b643e45cad49f15867822f29ca99f68382469e9ca1d4544ae375f156f16964"
+  version "0.18.0"
+  sha256 arm:   "82513ba86d8941e633ca5a8919d9d1a319e23b11d2c3364d58b876896cd9e007",
+         intel: "edbd03d426d732714c58ebc8c6e617df52573cc26f9d97fbabc075b51a2bb66b"
 
   # The project's mirror (Cloudflare R2), faster than GitHub's downloads; it keeps the newest stable.
   url "https://dl.agent-world.in/v#{version}/Agent-World-#{version}-#{arch}.dmg"
